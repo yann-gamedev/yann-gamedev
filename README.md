@@ -10,7 +10,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Building+AI+Systems+%26+LLM+Agents;%3E+Full-Stack+Web+%26+Bot+Engineering;%3E+Security+Auditing+%26+Self-Hosting;%3E+Turning+Theory+Into+Working+Prototypes" alt="Typing SVG" />
 </p>
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <img align="right" src="./astro.png" width="280" alt="Profile Illustration"/>
 
@@ -24,16 +24,16 @@ Currently expanding the **caecilia** project ecosystem, prepping for IT competit
 
 <br clear="right"/>
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/USERNAME_LINKEDIN"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin"></a>
-  <a href="https://www.instagram.com/USERNAME_IG"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram"></a>
-  <a href="https://medium.com/@USERNAME_MEDIUM"><img src="https://img.shields.io/badge/medium-logo?style=for-the-badge&logo=medium&logoColor=white&color=black" alt="medium"></a>
-  <a href="mailto:EMAIL_KAMU@gmail.com"><img src="https://img.shields.io/badge/gmail-logo?style=for-the-badge&logo=gmail&logoColor=white&color=black" alt="email"></a>
+  <a href="https://www.linkedin.com/in/christian-bagus/"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin"></a>
+  <a href="https://www.instagram.com/yannnxt_/"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram"></a>
+  <a href="https://medium.com/@christiannbaguss"><img src="https://img.shields.io/badge/medium-logo?style=for-the-badge&logo=medium&logoColor=white&color=black" alt="medium"></a>
+  <a href="mailto:christiannbaguss@gmail.com"><img src="https://img.shields.io/badge/gmail-logo?style=for-the-badge&logo=gmail&logoColor=white&color=black" alt="email"></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
@@ -59,7 +59,7 @@ Currently expanding the **caecilia** project ecosystem, prepping for IT competit
   <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite">
 </p>
 
-<h2 align="center">📊 Contributions</h2>
+<h2 align="center">Contributions</h2>
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph with language breakdown" width="100%"/>
