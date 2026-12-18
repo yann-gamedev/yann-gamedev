@@ -68,7 +68,7 @@ Currently expanding the **caecilia** project ecosystem, prepping for IT competit
 <h2 align="center">⌘ Commit Activity</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/USERNAME_GITHUB/USERNAME_GITHUB/output/pacman-contribution-graph-dark.svg" alt="pacman contribution graph">
+  <img src="https://raw.githubusercontent.com/yann-gamedev/yann-gamedev/output/pacman-contribution-graph-dark.svg" alt="pacman contribution graph">
 </p>
 
 <h2 align="center">⌘ Quote</h2>
