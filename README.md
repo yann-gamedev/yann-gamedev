@@ -12,7 +12,7 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-<img align="right" src="./avatar.png" width="280" alt="Profile Illustration"/>
+<img align="right" src="./astro.png" width="280" alt="Profile Illustration"/>
 
 Hey, I'm Chris — an Informatics student at UPN "Veteran" Jawa Timur and R&D staff at BEM Fasilkom who spends way too much time turning half-baked ideas into running systems.
 
